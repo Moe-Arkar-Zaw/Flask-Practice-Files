@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Others Page {% endblock %}
+
+{%block content %}
+        <h1>Filter</h1>
+        <p>{{sometext}}</p>
+        <p>{{sometext|upper}}</p>
+        <p>{{sometext|lower}}</p>
+        <p>{{sometext|title}}</p>
+        <p>{{sometext|replace('l','L')}}</p>
+        <p>{{sometext|reverse_string}}</p>
+        <p>{{sometext|repeat_string}}</p>
+        <p>{{sometext|repeat_string(5)}}</p>
+        <p>{{sometext|alternate_case}}</p>
+{% endblock %}
